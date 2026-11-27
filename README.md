@@ -37,6 +37,29 @@
 ---
 
 
+## 🚀 Currently Building: Yomi AI
+
+<a href="https://getyomi.in"><img src="https://img.shields.io/badge/getyomi.in-Personal%20AI%20agent-22c55e?style=for-the-badge&labelColor=001a0d" alt="Yomi AI" /></a>
+
+I work on **[Yomi](https://getyomi.in)**, a personal AI agent you talk to like a person. It reads your mail, plans your day and works across the apps you already use, from the web, the phone app, Telegram and more, and it asks before anything it can't undo.
+
+What I've shipped:
+
+- 🎨 **Chat backgrounds**: presets or your own photo, with names that stay readable in light and dark themes
+- 🔒 **Encrypted chats** rolled out to every user
+- 🧸 **Characters**: chat with a character in one tap, with faces that scroll
+- 🧩 Dashboard UI polish and fixes across the web app
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+> The Yomi codebase is private, so these contributions show up on my graph as private contributions.
+
+---
+
+
 ## 🧰 Tech Stack
 
 <table align="center" border="0" cellspacing="12">
