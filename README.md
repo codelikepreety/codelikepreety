@@ -144,13 +144,13 @@ What I've shipped:
 
 <div align="center">
 
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details and contribution graph" />
-
-<br/><br/>
-
 <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub Stats" />
 &nbsp;
 <img src="https://streak-stats.demolab.com?user=codelikepreety&theme=transparent&ring=a855f7&fire=f97316&currStreakLabel=22d3ee&sideLabels=c7c7d9&dates=8888a3&border=4c1d95&background=0d0d1a" height="175" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="./profile-summary-card-output/activity-overview.svg" height="195" alt="Activity overview: commits, pull requests, issues and code reviews" />
 
 </div>
 
