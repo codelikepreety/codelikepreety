@@ -146,7 +146,7 @@ What I've shipped:
 
 <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub Stats" />
 &nbsp;
-<img src="https://streak-stats.demolab.com?user=codelikepreety&theme=transparent&ring=a855f7&fire=f97316&currStreakLabel=22d3ee&sideLabels=c7c7d9&dates=8888a3&border=4c1d95&background=0d0d1a" height="175" alt="GitHub Streak" />
+<img src="./profile-summary-card-output/streak.svg" height="175" alt="GitHub Streak" />
 
 <br/><br/>
 
