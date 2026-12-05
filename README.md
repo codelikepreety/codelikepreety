@@ -144,13 +144,13 @@ What I've shipped:
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=codelikepreety&show_icons=true&theme=transparent&title_color=a855f7&text_color=c7c7d9&icon_color=22d3ee&border_color=4c1d95&bg_color=0d0d1a&hide_border=false&rank_icon=github" height="175" alt="GitHub Stats" />
-&nbsp;
-<img src="https://streak-stats.demolab.com?user=codelikepreety&theme=transparent&ring=a855f7&fire=f97316&currStreakLabel=22d3ee&sideLabels=c7c7d9&dates=8888a3&border=4c1d95&background=0d0d1a" height="175" alt="GitHub Streak" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" alt="Profile details and contribution graph" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=codelikepreety&theme=react-dark&bg_color=0d0d1a&color=a855f7&line=22d3ee&point=fbbf24&area=true&hide_border=true" width="100%" alt="Commit Activity Graph" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub Stats" />
+&nbsp;
+<img src="https://streak-stats.demolab.com?user=codelikepreety&theme=transparent&ring=a855f7&fire=f97316&currStreakLabel=22d3ee&sideLabels=c7c7d9&dates=8888a3&border=4c1d95&background=0d0d1a" height="175" alt="GitHub Streak" />
 
 </div>
 

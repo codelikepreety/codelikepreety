@@ -1,0 +1,26 @@
+name: profile cards
+
+# Rebuilds the stats and activity cards shown in README.md once a day,
+# so the profile doesn't depend on a public card server staying up.
+on:
+  schedule:
+    - cron: "30 0 * * *" # 06:00 in Kolkata
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # v0.13.0, pinned to its commit
+      - uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          THEME: tokyonight
