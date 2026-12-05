@@ -1,10 +1,10 @@
 name: profile cards
 
-# Rebuilds the stats and activity cards shown in README.md once a day,
+# Rebuilds the stats and activity cards shown in README.md every 3 hours,
 # so the profile doesn't depend on a public card server staying up.
 on:
   schedule:
-    - cron: "30 0 * * *" # 06:00 in Kolkata
+    - cron: "30 */3 * * *" # every 3 hours (06:00, 09:00, ... in Kolkata)
   workflow_dispatch:
 
 permissions:
