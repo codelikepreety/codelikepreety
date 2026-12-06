@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="195" viewBox="0 0 495 195" role="img" aria-label="Contribution streak">
+  <style>
+    .big { font: 700 28px 'Segoe UI', Ubuntu, sans-serif; fill: #c7c7d9 }
+    .cur { font: 700 28px 'Segoe UI', Ubuntu, sans-serif; fill: #c7c7d9 }
+    .lbl { font: 400 14px 'Segoe UI', Ubuntu, sans-serif; fill: #c7c7d9 }
+    .curlbl { font: 700 14px 'Segoe UI', Ubuntu, sans-serif; fill: #22d3ee }
+    .date { font: 400 12px 'Segoe UI', Ubuntu, sans-serif; fill: #8888a3 }
+  </style>
+  <rect x="0.5" y="0.5" width="494" height="194" rx="4.5" fill="#0d0d1a" stroke="#4c1d95" />
+  <line x1="165" y1="28" x2="165" y2="170" stroke="#2a2a44" />
+  <line x1="330" y1="28" x2="330" y2="170" stroke="#2a2a44" />
+
+  <text x="82.5" y="79" text-anchor="middle" class="big">168</text>
+  <text x="82.5" y="114" text-anchor="middle" class="lbl">Total Contributions</text>
+  <text x="82.5" y="140" text-anchor="middle" class="date">Jul 9, 2025 – Present</text>
+
+  <circle cx="247.5" cy="71" r="40" fill="none" stroke="#a855f7" stroke-width="5" />
+  <rect x="232" y="22" width="31" height="16" fill="#0d0d1a" />
+  <path transform="translate(237.5 19) scale(0.8)" fill="#f97316" d="M12.5 0c.9 3.4-.6 5.6-2.3 7.6C8.4 9.7 6.5 11.9 7 15.5c-1.6-1-2.6-2.7-2.6-4.7C2.3 12.9 1 15.6 1 18.5 1 23.2 5.4 27 12.5 27S24 23.2 24 18.5c0-5.8-4.3-8.6-6-12.5-.8 2-1.7 3.2-3 3.8.6-3.5-.4-7-2.5-9.8z" />
+  <text x="247.5" y="81" text-anchor="middle" class="cur">7</text>
+  <text x="247.5" y="140" text-anchor="middle" class="curlbl">Current Streak</text>
+  <text x="247.5" y="160" text-anchor="middle" class="date">Nov 30 – Dec 6, 2026</text>
+
+  <text x="412.5" y="79" text-anchor="middle" class="big">12</text>
+  <text x="412.5" y="114" text-anchor="middle" class="lbl">Longest Streak</text>
+  <text x="412.5" y="140" text-anchor="middle" class="date">Apr 20 – May 1, 2026</text>
+</svg>
