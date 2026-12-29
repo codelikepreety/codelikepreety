@@ -20,6 +20,11 @@
 </div>
 
 ---
+## Holopin Badges
+
+[![My Holopin badges](https://holopin.me/codelikepreety)](https://holopin.io/@codelikepreety)
+
+---
 
 
 ## 🧑‍💻 About Me
