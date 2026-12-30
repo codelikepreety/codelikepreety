@@ -22,7 +22,7 @@
 ---
 ## Holopin Badges
 
-[![My Holopin badges](https://holopin.me/codelikepreety)](https://holopin.io/@codelikepreety)
+<a href="https://www.holopin.io/userbadge/cmyajcwxv0004ig08ef131i0x"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbHVjaXc5cHY3MjI2NjBmbDNqcTg0M2VmcCIsImVkaXRzIjp7InJvdGF0ZSI6bnVsbH19" alt="YFOSP First Contribution badge" width="160" /></a>
 
 ---
 
