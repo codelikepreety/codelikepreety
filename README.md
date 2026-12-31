@@ -23,6 +23,7 @@
 ## Holopin Badges
 
 <a href="https://www.holopin.io/userbadge/cmyajcwxv0004ig08ef131i0x"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbHVjaXc5cHY3MjI2NjBmbDNqcTg0M2VmcCIsImVkaXRzIjp7InJvdGF0ZSI6bnVsbH19" alt="YFOSP First Contribution badge" width="160" /></a>
+<a href="https://www.holopin.io/userbadge/cmybyimw80005jo08slkcci5l"><img src="https://assets.holopin.io/eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbXdleXljbGcwMDAwbDIwODBoZTRmNWUzIiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=" alt="Advent of Workflow 2026 badge" width="160" /></a>
 
 ---
 
