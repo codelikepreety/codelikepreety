@@ -1,14 +1,19 @@
 name: profile cards
 
-# Rebuilds the stats, streak and activity cards in README.md every 3 hours,
+# Rebuilds the stats, streak and activity cards in README.md every 30 minutes,
 # so the profile doesn't depend on a public card server staying up.
 on:
   schedule:
-    - cron: "30 */3 * * *" # every 3 hours (06:00, 09:00, ... in Kolkata)
+    # GitHub skips many scheduled runs, so ask often and off the busy :00 and :30.
+    - cron: "13,43 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# one run at a time, so two runs never push over each other
+concurrency:
+  group: profile-cards
 
 jobs:
   cards:
@@ -24,7 +29,7 @@ jobs:
           BRANCH_NAME: main
           TIME_ZONE: Asia/Kolkata
           THEME: tokyonight
-      # the plus-shaped activity overview (commits, PRs, issues, reviews)
+      # our own cards live in cards/: the action above empties its output folder
       - name: activity overview and streak cards
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -35,6 +40,6 @@ jobs:
           node scripts/streak-card.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output/activity-overview.svg profile-summary-card-output/streak.svg
+          git add cards/activity-overview.svg cards/streak.svg
           git diff --cached --quiet || git commit -m "chore(cards): update activity and streak"
           git push origin HEAD:main

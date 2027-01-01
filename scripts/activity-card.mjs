@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync } from "node:fs"
 
 const login = process.env.USERNAME
 const token = process.env.GITHUB_TOKEN
-const out = process.env.OUT ?? "profile-summary-card-output/activity-overview.svg"
+const out = process.env.OUT ?? "cards/activity-overview.svg"
 
 const query = `query($login: String!) {
   user(login: $login) {

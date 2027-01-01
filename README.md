@@ -152,11 +152,11 @@ What I've shipped:
 
 <img src="./profile-summary-card-output/tokyonight/3-stats.svg" height="175" alt="GitHub Stats" />
 &nbsp;
-<img src="./profile-summary-card-output/streak.svg" height="175" alt="GitHub Streak" />
+<img src="./cards/streak.svg" height="175" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="./profile-summary-card-output/activity-overview.svg" height="195" alt="Activity overview: commits, pull requests, issues and code reviews" />
+<img src="./cards/activity-overview.svg" height="195" alt="Activity overview: commits, pull requests, issues and code reviews" />
 
 </div>
 

@@ -5,7 +5,7 @@ import { writeFileSync, mkdirSync } from "node:fs"
 
 const login = process.env.USERNAME
 const token = process.env.GITHUB_TOKEN
-const out = process.env.OUT ?? "profile-summary-card-output/streak.svg"
+const out = process.env.OUT ?? "cards/streak.svg"
 
 async function gql(query, variables) {
   const res = await fetch("https://api.github.com/graphql", {
