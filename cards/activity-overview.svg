@@ -18,7 +18,7 @@
     <text x="205" y="126" text-anchor="end" class="num">27</text>
     <text x="25" y="150" class="row">Code review</text>
     <text x="205" y="150" text-anchor="end" class="num">133</text>
-    <text x="25" y="174" class="note">+390 in private repos</text>
+    <text x="25" y="174" class="note">+394 in private repos</text>
   <line x1="303" y1="108" x2="427" y2="108" stroke="#2a2a44" stroke-width="2" />
   <line x1="365" y1="46" x2="365" y2="170" stroke="#2a2a44" stroke-width="2" />
   <polygon points="338.2,108.0 365.0,121.6 373.3,108.0 365.0,82.7" fill="#a855f7" fill-opacity="0.25" stroke="#a855f7" stroke-width="1.5" />
